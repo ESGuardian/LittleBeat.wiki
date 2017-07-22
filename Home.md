@@ -10,6 +10,7 @@ LittleBeat - программный аплаенс, который в этом �
 [Резервная копия и восстановление](Резервная-копия-и-восстановление)  
 [Переезд на новую машину](Переезд-на-новую-машину)   
 [Индекс процессов Windows](Индекс-процессов-Windows)   
-[Wazuh HostIDS Addon](Wazuh-HostIDS-Addon) 
+[Wazuh HostIDS Addon](Wazuh-HostIDS-Addon)  
+[Зачем нужен Wazuh](Зачем-нужен-Wazuh)  
 
 
