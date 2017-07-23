@@ -12,5 +12,7 @@ LittleBeat - программный аплаенс, который в этом �
 [Индекс процессов Windows](Индекс-процессов-Windows)   
 [Wazuh HostIDS Addon](Wazuh-HostIDS-Addon)  
 [Зачем нужен Wazuh](Зачем-нужен-Wazuh)  
+[Установка агентов Wazuh](Установка-агентов-Wazuh)  
+
 
 
