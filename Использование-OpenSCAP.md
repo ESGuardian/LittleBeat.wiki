@@ -33,7 +33,7 @@ SCAP предоставляет набор стандартов, определ�
 
 Вот и всё. 
 
-[Home](Home)
+[Home](Home)  
 [Wazuh HostIDS Addon](Wazuh-HostIDS-Addon)  
 [Зачем нужен Wazuh](Зачем-нужен-Wazuh)  
 [Установка агентов Wazuh](Установка-агентов-Wazuh)  
