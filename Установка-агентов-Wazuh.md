@@ -180,6 +180,6 @@
 [Home](Home)  
 [Wazuh HostIDS Addon](Wazuh-HostIDS-Addon)  
 [Зачем нужен Wazuh](Зачем-нужен-Wazuh)  
-
+[Использование OpenSCAP](Использование-OpenSCAP)  
 
 

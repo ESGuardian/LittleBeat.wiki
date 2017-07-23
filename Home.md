@@ -13,6 +13,6 @@ LittleBeat - программный аплаенс, который в этом �
 [Wazuh HostIDS Addon](Wazuh-HostIDS-Addon)  
 [Зачем нужен Wazuh](Зачем-нужен-Wazuh)  
 [Установка агентов Wazuh](Установка-агентов-Wazuh)  
-
+[Использование OpenSCAP](Использование-OpenSCAP)  
 
 

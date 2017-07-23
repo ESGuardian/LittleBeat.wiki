@@ -6,3 +6,4 @@
 [Home](Home)  
 [Wazuh HostIDS Addon](Wazuh-HostIDS-Addon)  
 [Установка агентов Wazuh](Установка-агентов-Wazuh)  
+[Использование OpenSCAP](Использование-OpenSCAP)  
