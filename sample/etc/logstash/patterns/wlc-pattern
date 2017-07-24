@@ -1,0 +1,6 @@
+# WLC Unknown
+WLCUNKNOWN %{SYSLOGTIMESTAMP:timestamp}: %{DATA:event_name}: [^:]+:%{NOTSPACE:event_code} %{GREEDYDATA:log_msg}
+
+WLCHAVEMAC .*[client|mobile] %{MAC:src_mac}
+WLCHAVEUSERNAME .*[U|u]sername.*?\(%{DATA:username}\)
+
