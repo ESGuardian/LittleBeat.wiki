@@ -61,5 +61,9 @@ filter {
 }
 ```
 Теперь мы можем использовать это новое поле в сёчах, визуализациях и фильтрах. На экране, это может выглядеть, например, вот так:
-`добавить картинку`
+![](img/wazuh_add_field.jpg)
+
+[Home](Home)  
+[Wazuh HostIDS Addon](Wazuh-HostIDS-Addon)  
+[OSSEC агент на русской Windows](OSSEC-агент-на-русской-Windows)  
  

@@ -182,6 +182,7 @@
 [Home](Home)  
 [Wazuh HostIDS Addon](Wazuh-HostIDS-Addon)  
 [OSSEC агент на русской Windows](OSSEC-агент-на-русской-Windows)  
+[Пополнение данных Wazuh](Пополнение-данных-Wazuh)
 [Зачем нужен Wazuh](Зачем-нужен-Wazuh)  
 [Использование OpenSCAP](Использование-OpenSCAP)  
 

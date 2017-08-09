@@ -6,5 +6,6 @@
 [Home](Home)  
 [Wazuh HostIDS Addon](Wazuh-HostIDS-Addon)  
 [Установка агентов Wazuh](Установка-агентов-Wazuh)  
+[OSSEC агент на русской Windows](OSSEC-агент-на-русской-Windows)  
 [Использование OpenSCAP](Использование-OpenSCAP)  
 [Сбор логов сетевых устройств](Сбор-логов-сетевых-устройств)  
