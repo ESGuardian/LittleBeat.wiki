@@ -2,9 +2,9 @@
 [Документацию на OSSEC](https://ossec.github.io/docs/)  
 [Документацию на Wazuh](https://documentation.wazuh.com/current/user-manual/index.html)
 
-Начиная с версии LittleBeat 6.1 это дополнение называется Wazuh (OSSEC) Addon.
+Начиная с версии LittleBeat 6.1, это дополнение называется Wazuh (OSSEC) Addon.
 
-Интеграция LittleBeat и Wazuh состоит в том, что на LittleBeat устанавливается Wazuh Manager (OSSEC Server). Кроме того конфигурируется Logstash и добавляются дашборды для Kibana. Начиная с LittleBeat 6.1 Wazuh RestFULL API и Wazuh Kibana Plugin не устанавливаются.  
+Интеграция LittleBeat и Wazuh состоит в том, что на LittleBeat устанавливается Wazuh Manager (OSSEC Server). Кроме того конфигурируется Logstash и добавляются дашборды для Kibana. Начиная с LittleBeat 6.1, Wazuh RestFULL API и Wazuh Kibana Plugin не устанавливаются.  
 
 Установку можно запустить из главной консоли LittleBeat (пункт меню: Дополнения). Технически установка состоит в запуске контейнера docker. Это мой собственный контейнер, он сделан на основе контейнера atomicorp/ossec-server с некоторыми незначительными правками. Самая главная правка, конечно, в том, что устанавливается не ossec-server, а wazuh-manager 3.2.
 
@@ -18,6 +18,8 @@ echo '0  3   * * 2 root docker exec -it ossec-server  bash -c "cd /var/ossec/bin
 Последняя строчка добавляет в crontab еженедельный апдейт набора правил для OSSEC. Используется Wazuh OSSEC Ruleset.
 
 Поскольку используется docker volumes, все конфигурационные файлы OSSEC, его alert log, а также декодеры, правила и т.п. можно найти здесь: `/var/lib/docker/volumes/ossec-data/_data/`. Здесь же их можно редактировать.
+
+Контейнер esguardian/ossec-docker можно использовать совершенно независимо от LittleBeat. Нормальный такой, продвинутый OSSEC Server.
 
 [Home](Home)  
 [Зачем нужен Wazuh](Зачем-нужен-Wazuh)  
