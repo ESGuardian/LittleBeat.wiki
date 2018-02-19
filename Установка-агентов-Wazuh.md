@@ -2,16 +2,17 @@
 
 Вы можете использовать центральный репозиторий Wazuh или загрузить пакеты для нужных ОС локально. В последнем случае вы можете загрузить пакеты из [Wazuh Packages List](https://documentation.wazuh.com/current/installation-guide/packages-list/index.html)
 
-### Установка на Debian-подобных Linux
-        sudo su
-        apt-get install curl apt-transport-https lsb-release
-        curl -s https://packages.wazuh.com/key/GPG-KEY-WAZUH | apt-key add -
-        CODENAME=$(lsb_release -cs)
-        echo "deb https://packages.wazuh.com/apt $CODENAME main" \
-        | tee /etc/apt/sources.list.d/wazuh.list
-        apt-get update
-        apt-get install wazuh-agent
-        exit
+### Установка и регистрация агента на Debian-подобных Linux
+        cd /tmp
+        # скачиваем пакет и устанавливаем его
+        wget https://packages.wazuh.com/3.x/apt/pool/main/w/wazuh-agent/wazuh-agent_3.2.0-1_amd64.deb
+        dpkg -i wazuh-agent_3.2.0-1_amd64.deb
+        # корректируем конфиг, указываем в нем адрес сервера
+        sed -i 's/MANAGER_IP/littlebeat/' /var/ossec/etc/ossec.conf
+        # Регистрируем агента на сервере
+        /var/ossec/bin/agent-auth -m littlebeat
+        # запускаем агента
+        /var/ossec/bin/ossec-control restart
 
 ### Установка на CentOS
         sudo su
